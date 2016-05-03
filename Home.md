@@ -50,3 +50,37 @@
 <script src="http://static.qiakr.com/js/qk.mall.min.js"></script>
 ```
 weui详情文档见[weui官方文档](https://github.com/weui/weui/wiki)
+
+### CDN部分资源
+
+```
+{
+	jquery: "http://static.qiakr.com/plugins/jquery2.0.min",
+  jquery_1_9:'http://static.qiakr.com/js/jquery-1.9.1.min',
+  cookie: "http://static.qiakr.com/plugins/jquery.cookie.min",
+  avalon:"avalon",
+  mmHistory:"http://static.qiakr.com/source/avalon/mmHistory",
+  mmPromise:"http://static.qiakr.com/source/avalon/mmPromise",
+  mmRouter:"http://static.qiakr.com/source/avalon/mmRouter",
+  common:'http://static.qiakr.com/source/qk.common.min',
+  utils:'qk.utils',
+
+  moment:'http://static.qiakr.com/plugins/moment',
+  maxlength:"http://static.qiakr.com/source/bootstrap_maxlength/bootstrap-maxlength.min",
+  tagsinput:"http://static.qiakr.com/source/bootstrap_tagsinput/bootstrap-tagsinput.min",
+  summernote:"http://static.qiakr.com/source/summernote/summernote.min",
+  webuploader: "http://static.qiakr.com/js/webuploader.min",
+  io: "http://static.qiakr.com/js/socket.io",
+  daterangepicker: "http://static.qiakr.com/plugins/daterangepicker2",
+  niceV:'http://static.qiakr.com/plugins/jquery.validator',
+  validate:'http://static.qiakr.com/plugins/jquery.validate.min',
+  location:'http://static.qiakr.com/js/location',
+
+  swiper:'http://static.qiakr.com/plugins/swiper.min',
+  charcount:'http://static.qiakr.com/plugins/jquery.charcount',
+  qrcode:'http://static.qiakr.com/wx/qrcode',
+  jqueryui:'http://static.qiakr.com/plugins/jquery-ui.min',
+
+  xss:'http://static.qiakr.com/source/xss',
+}
+```

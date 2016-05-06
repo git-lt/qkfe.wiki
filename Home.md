@@ -10,19 +10,45 @@
 - JS模块编写和管理规范
 - CSS模块编写和管理规范
 - 项目目录结构规范
+- javascript编程技巧与优化
 
 ## 组件
 
-### PC端组件
+### PC端
+
+#### 公共组件
 
 - [loading](http://git-lt.github.io/2016/03/01/uiLoading-readme/)
 - [pagination](http://git-lt.github.io/2016/02/24/bs-pagination/)
 
+#### 业务组件
+
+- 门店选择弹框
+- 商品选择弹框
+- 导购选择弹框
+- 省市区选择
+- 日期时间选择
+
+### H5端
+
+#### 公共组件
+
+- [弹出层：dialog](http://git-lt.github.io/qiakr_demo/weui/dialog.html) dialog toast offcanvas loading acitons
+- 消息提示：Notification
+- 选项卡：Tabs
+- 折叠面板：accordion
+- 图片延迟加载：lazyload
+- 类型,平台和环境检测
+- 本地存储
+- 手势处理
+- 无限加载
+- 下拉刷新与上拉加载
 
 
-### H5端组件
+#### 业务组件
 
-- [dialog](http://git-lt.github.io/qiakr_demo/weui/dialog.html)
+- 登录
+
 
 
 

@@ -11,6 +11,21 @@
 - CSS模块编写和管理规范
 - 项目目录结构规范
 
+## 组件
+
+### PC端组件
+
+- [loading](http://git-lt.github.io/2016/03/01/uiLoading-readme/)
+- [pagination](http://git-lt.github.io/2016/02/24/bs-pagination/)
+
+
+
+### H5端组件
+
+- [dialog](http://git-lt.github.io/qiakr_demo/weui/dialog.html)
+
+
+
 ## 切图指引
 ### PC端
 基于BootstrapUI框架[UBOLD](http://view.jqueryfuns.com/%E9%A2%84%E8%A7%88-/2015/11/13/bd8e8c6b10cca97713963f286eabd735/)

@@ -5,6 +5,11 @@
 ## 规范
 
 - [css编码规范](https://github.com/git-lt/qkfe/wiki/css-style-guid)
+- javascript编码规范
+- HTML编码规范
+- JS模块编写和管理规范
+- CSS模块编写和管理规范
+- 项目目录结构规范
 
 ## 切图指引
 ### PC端

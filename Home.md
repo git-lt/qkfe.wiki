@@ -10,7 +10,6 @@
 - JS模块编写和管理规范
 - CSS模块编写和管理规范
 - 项目目录结构规范
-
 - javascript编程技巧与优化
 - [移动端开发技巧汇总](http://coderlt.coding.me/2016/02/24/Front-end-sharing/)
 
@@ -22,7 +21,6 @@
 
 - [uiLoading 加载提示](http://git-lt.github.io/2016/03/01/uiLoading-readme/)
 - [pagination 分页](http://git-lt.github.io/2016/02/24/bs-pagination/)
-
 - [select2 下拉框](http://select2.github.io/examples.html)
 - [dialog 弹出层](http://aui.github.io/artDialog/doc/index.html)
 - [kindeditor 富文本编辑器](http://kindeditor.net/docs/usage.html)

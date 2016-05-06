@@ -10,7 +10,9 @@
 - JS模块编写和管理规范
 - CSS模块编写和管理规范
 - 项目目录结构规范
+
 - javascript编程技巧与优化
+- [移动端开发技巧汇总](http://coderlt.coding.me/2016/02/24/Front-end-sharing/)
 
 ## 组件
 
@@ -18,8 +20,20 @@
 
 #### 公共组件
 
-- [loading](http://git-lt.github.io/2016/03/01/uiLoading-readme/)
-- [pagination](http://git-lt.github.io/2016/02/24/bs-pagination/)
+- [uiLoading 加载提示](http://git-lt.github.io/2016/03/01/uiLoading-readme/)
+- [pagination 分页](http://git-lt.github.io/2016/02/24/bs-pagination/)
+
+- [select2 下拉框](http://select2.github.io/examples.html)
+- [dialog 弹出层](http://aui.github.io/artDialog/doc/index.html)
+- [kindeditor 富文本编辑器](http://kindeditor.net/docs/usage.html)
+- [qrcode 二维码生成](http://code.ciaoca.com/javascript/qrcode/)
+- [ECharts 百度图表](http://echarts.baidu.com/index.html)
+- [webuploader 文件上传](http://fex.baidu.com/webuploader/getting-started.html)
+- [toastr 消息提醒](http://www.jqcool.net/demo/201406/jquery-toastr/demo.html)
+- [artTemplate 模板](http://aui.github.io/artTemplate/)
+- [nice validator 表单验证](http://validator.niceue.com/)
+
+
 
 #### 业务组件
 
@@ -33,7 +47,7 @@
 
 #### 公共组件
 
-- [弹出层：dialog](http://git-lt.github.io/qiakr_demo/weui/dialog.html) dialog toast offcanvas loading acitons
+- [弹出层](http://git-lt.github.io/qiakr_demo/weui/dialog.html) 包含 dialog toast offcanvas loading actions
 - 消息提示：Notification
 - 选项卡：Tabs
 - 折叠面板：accordion

@@ -39,7 +39,7 @@
 - 折叠面板：accordion
 - 图片延迟加载：lazyload
 - 类型,平台和环境检测
-- 本地存储
+- 本地存储 cookie.js store.js
 - 手势处理
 - 无限加载
 - 下拉刷新与上拉加载

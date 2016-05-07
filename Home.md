@@ -1,5 +1,6 @@
 洽客前端规范 与 技术知识体系
 
+[洽客技术博客](http://git-lt.github.io/qkfe/)
 [静态项目示例](https://github.com/git-lt/qiakr_demo)
 
 ## 规范

@@ -64,9 +64,25 @@
 
 - 登录
 
+## 工具与优化
+
+- [资源与工具](https://github.com/AlloyTeam/Mars/tree/master/tools)
+- [前端优化不完全指南](http://aotu.io/notes/2016/03/16/optimization/)
+
+## 无线端疑难杂症速查参考
+
+- [移动Web应用开发入门指南](https://github.com/maxzhang/maxzhang.github.com/issues/32)
+- [手Q Mobile开发经验沉淀](https://github.com/imweb/mobile)
+- [iOS与Android平台上问题列表](https://github.com/AlloyTeam/Mars/tree/master/issues)
+- [微信内置浏览器WebApp开发，踩坑](https://github.com/maxzhang/maxzhang.github.com/issues/31)
+
+## 关于fixed
+
+- [移动端web页面使用position:fixed问题总结](https://github.com/maxzhang/maxzhang.github.com/issues/2)
+- [解决position:fixed自适应BUG](https://github.com/maxzhang/maxzhang.github.com/issues/11)
 
 
-
+---
 ## 切图指引
 
 ### PC端

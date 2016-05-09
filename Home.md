@@ -15,6 +15,7 @@
 - CSS模块编写和管理规范
 - 项目目录结构规范
 - javascript编程技巧与优化
+- [Hybrid交互规范](http://coderlt.coding.me/2015/10/27/HybridApp-Doc/)
 
 ## 组件
 

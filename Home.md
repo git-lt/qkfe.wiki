@@ -9,12 +9,12 @@
 - [css编码规范](https://github.com/git-lt/qkfe/wiki/css-style-guid)
 - [javascript编码规范](https://github.com/git-lt/qkfe/wiki/javascript-style-guide)
 - [HTML编码规范](https://github.com/git-lt/qkfe/wiki/html-style-guide)
+- [移动端开发技巧汇总](http://coderlt.coding.me/2016/02/24/Front-end-sharing/)
+- [无线端最佳字体设置](https://github.com/git-lt/qkfe/wiki/font-family)
 - JS模块编写和管理规范
 - CSS模块编写和管理规范
 - 项目目录结构规范
 - javascript编程技巧与优化
-- [移动端开发技巧汇总](http://coderlt.coding.me/2016/02/24/Front-end-sharing/)
-- [无线端最佳字体设置](https://github.com/git-lt/qkfe/wiki/font-family)
 
 ## 组件
 
@@ -83,6 +83,7 @@
 
 
 ---
+
 ## 切图指引
 
 ### PC端

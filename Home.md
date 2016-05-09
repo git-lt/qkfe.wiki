@@ -15,7 +15,6 @@
 - JS模块编写和管理规范
 - CSS模块编写和管理规范
 - 项目目录结构规范
-- javascript编程技巧与优化
 
 
 ## 组件
@@ -70,6 +69,7 @@
 
 - [资源与工具](https://github.com/AlloyTeam/Mars/tree/master/tools)
 - [前端优化不完全指南](http://aotu.io/notes/2016/03/16/optimization/)
+- JavaScript编程技巧与优化
 
 ## 无线端疑难杂症速查参考
 

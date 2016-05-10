@@ -50,12 +50,12 @@
 #### 公共组件
 
 - [弹出层](http://git-lt.github.io/qiakr_demo/weui/dialog.html) 包含 dialog toast offcanvas loading actions
-- 消息提示：Notification
-- 选项卡：Tabs
+- 消息提示：notification
+- 选项卡：tabs
 - 折叠面板：accordion
-- 搜索：searchBar
-- 表单验证：form
-- 图片上传：validator
+- 搜索：searchbar
+- 表单验证：validator
+- 图片上传：imguploader
 - 图片延迟加载：lazyload
 - 类型,平台和环境检测
 - 本地存储 cookie.js store.js

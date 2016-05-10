@@ -53,6 +53,9 @@
 - 消息提示：Notification
 - 选项卡：Tabs
 - 折叠面板：accordion
+- 搜索：searchBar
+- 表单验证：form
+- 图片上传：validator
 - 图片延迟加载：lazyload
 - 类型,平台和环境检测
 - 本地存储 cookie.js store.js
